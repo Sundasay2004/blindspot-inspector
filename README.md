@@ -6,7 +6,7 @@ BlindSpot Inspector is a portfolio-grade prototype for industrial visual quality
 
 > Research prototype. It is not validated for production quality control or safety-critical decisions. A benchmark result is not a guarantee for a real camera, factory, or product.
 
-![Synthetic-only model walkthrough showing an input, anomaly heatmap, and generated mask.](docs/assets/synthetic_demo_preview.png)
+![Synthetic-only model walkthrough showing an input, anomaly heatmap, and generated mask.](docs/assets/synthetic_demo_preview.jpg)
 
 The preview uses generated surface images only. It demonstrates the workflow and must not be read as a real-world performance claim.
 

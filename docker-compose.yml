@@ -1,0 +1,21 @@
+services:
+  api:
+    build: .
+    command: uvicorn blindspot_inspector.api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    environment:
+      BLINDSPOT_MODEL_PATH: /app/artifacts/model.pt
+      BLINDSPOT_MANUALS_DIR: /app/manuals
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+      - ./manuals:/app/manuals:ro
+  ui:
+    build: .
+    command: streamlit run app/streamlit_app.py --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    environment:
+      BLINDSPOT_API_URL: http://api:8000
+    depends_on:
+      - api

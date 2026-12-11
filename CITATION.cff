@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this portfolio project, cite it as below. Cite benchmark datasets separately."
+title: "BlindSpot Inspector"
+abstract: "A human-reviewed visual anomaly inspection prototype with quality gating, anomaly localization, SOP retrieval, and a classical baseline."
+authors:
+  - family-names: Malik
+    given-names: Sundas
+date-released: 2026-12-11
+version: 0.1.0
+license: MIT
+type: software
