@@ -10,6 +10,10 @@ BlindSpot Inspector is a portfolio-grade prototype for industrial visual quality
 
 The preview uses generated surface images only. It demonstrates the workflow and must not be read as a real-world performance claim.
 
+### Sample media
+
+The [dashboard result preview](docs/assets/dashboard_result_preview.jpg) and [10-second sample walkthrough](docs/assets/sample_inspection_walkthrough.mp4) are rendered from an actual model inference on the generated `sample_000.png` image. They show the sample decision, heatmap, quality gate, and retrieved SOP passage. They are **not screenshots or a screen recording of the running Streamlit interface**. All sample media uses synthetic data and is not a factory benchmark.
+
 ## What makes this more than an anomaly heatmap
 
 - **Quality gate:** rejects blurry, underexposed, overexposed, or undersized images before model scoring.
@@ -97,6 +101,7 @@ python scripts/train.py --normal-dir data/synthetic_demo/train/good \
   --calibration-dir data/synthetic_demo/validation/good \
   --output artifacts/patch_memory_demo.pt
 python scripts/export_demo_figure.py
+python scripts/export_demo_media.py
 ```
 
 Synthetic examples are only for demonstrating the workflow. Do not describe their scores as industrial benchmark results.
